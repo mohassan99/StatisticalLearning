@@ -1,6 +1,6 @@
 # Statistical Learning in R: Project Reports
 
-Rendered reports for three team projects in R (Fall 2022). Code and full write-ups live in each project's own repo.
+Rendered reports for three projects in R (Fall 2022): Walmart and Sentiment Analysis were team projects with Jason Young and Unnati Narang; the Movie Recommender was individual work. Code and full write-ups live in each project's own repo.
 
 | Report | Project | Code |
 |---|---|---|

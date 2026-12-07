@@ -1,22 +1,9 @@
-# Machine Learning in R  
-  
-## Syllabus  
+# Statistical Learning in R: Project Reports
 
-### Course Description  
-This course introduces modern techniques for statistical analysis of complex and massive data. Examples of these are model selection for regression/classification, nonparametric models including splines and kernel models, regularization, dimension reduction, and clustering analysis. Applications are discussed as well as computation and theoretical foundations.  
-### Course Prerequisite  
-Knowledge of basic multivariate calculus, statistical inference, and linear algebra. You should be comfortable with the following concepts: probability distribution functions, expectations, conditional distributions, likelihood functions, random samples, estimators, and linear regression models.  
-  
-### Course Goals and Objectives  
-By the end of the course, you will be able to:  
-•	Familiarize yourself with a broad range of approaches and techniques in machine learning.  
-•	Have a deeper understanding of major algorithms and techniques in machine learning.  
-•	Build analytics pipelines for regression problems.  
-•	Build analytics pipelines for classification problems.  
-•	Build analytics pipelines for recommendation problems.  
-  
-### Textbook and Readings  
-There is no required textbook for this course. Regarding statistical approaches to machine learning, there are two popular textbooks suggested as a resource:  
-•	An Introduction to Statistical Learning with Applications in R (basic)  
-•	The Elements of Statistical Learning: Data Mining, Inference, and Prediction (more advanced)  
- 
+Rendered reports for three team projects in R (Fall 2022, with Jason Young and Unnati Narang). Code and full write-ups live in each project's own repo.
+
+| Report | Project | Code |
+|---|---|---|
+| `2- PCA Regression Report.pdf` | Walmart weekly sales forecasting with SVD noise reduction and per-store regression | [Walmart-Rolling-Sales-Forecasts-PCA-Regression](https://github.com/mohassan99/Walmart-Rolling-Sales-Forecasts-PCA-Regression) |
+| `3 - Sentiment Analysis Vocabulary Creation.html`, `3- Sentiment Analysis Report.docx` | IMDB review sentiment with lasso logistic regression | [Sentiment-Analysis](https://github.com/mohassan99/Sentiment-Analysis) |
+| `4 - Movie Recommender Report.html` | Movie recommendations with collaborative filtering and a Shiny app | [Movie-Recommender---Collaborative-Filtering](https://github.com/mohassan99/Movie-Recommender---Collaborative-Filtering) |
